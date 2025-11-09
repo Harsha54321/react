@@ -1,0 +1,43 @@
+body {
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #f9fafb;
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 1rem 2rem;
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2563eb; 
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+nav a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.active-link {
+  background-color: #2563eb;
+  color: white;
+}
+
+.main-content {
+  padding: 2rem;
+  text-align: center;
+}
+
+h2 {
+  color: #111827;
+}

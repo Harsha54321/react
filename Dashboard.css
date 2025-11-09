@@ -1,0 +1,49 @@
+.dashboard-container {
+  display: flex;
+  height: 80vh;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 2rem auto;
+  max-width: 900px;
+  background: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-sidebar {
+  background-color: #f3f4f6;
+  padding: 1.5rem;
+  width: 220px;
+  border-right: 1px solid #e5e7eb;
+}
+
+.dashboard-sidebar h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  color: #111827;
+}
+
+.dashboard-sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.dashboard-sidebar li {
+  margin-bottom: 0.75rem;
+}
+
+.dashboard-sidebar a {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 500;
+}
+
+.dashboard-sidebar a:hover {
+  text-decoration: underline;
+
+}
+
+.dashboard-main {
+  flex: 1;
+  padding: 2rem;
+}

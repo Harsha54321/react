@@ -1,0 +1,21 @@
+.container-img{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(158, 156, 156);
+    border: 3px solid black;
+    cursor: pointer;
+}
+
+.Image{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(158, 156, 156);
+    border: 3px solid black;
+    cursor: pointer;
+}
+.context{
+    border:3px solid black;
+    padding: 30px;
+    background-color: blueviolet;
+    
+}
